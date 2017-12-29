@@ -1,5 +1,3 @@
-# `ConfigContext` and friends
-
 The java-manta SDK supports an abundance of methods for client configuration in order to accomodate extremely flexible configuration methods, simple environment-based configuration, plain setters, and everything in between. In this guide, we'll explore some of these strategies for providing configuration to the client.
 
 ## The `ConfigContext` interfaces
@@ -16,15 +14,13 @@ ConfigContext config = new DefaultsConfigContext();
 
 Interfaces are great, but eventually you'll need to actually include your own settings. There are a variety of options for this task depending on where the values are going to be specified. The following table relates configuration sources to the relevant `ConfigContext` implementation:
 
-|--------|-------|
-| Source | Class |
-|--------|-------|
-| Plain Java code using setters | `StandardConfigContext` |
-| Environment variables | `EnvVarConfigContext` |
-| System properties (either through `-D` command-line flags or `.properties` files) | `SystemSettingsConfigContext` |
-| A `java.util.Map` | `MapConfigContext` |
-| Default configuration | `DefaultsConfigContext` |
-|----------------|
+|  Class                        | Source                                                              |
+|-------------------------------|---------------------------------------------------------------------|
+| `StandardConfigContext`       | Plain Java code using setters                                       |
+| `EnvVarConfigContext`         | Environment variables                                               |
+| `SystemSettingsConfigContext` | System properties (`-D` command-line flags or `.properties` files)  |
+| `MapConfigContext`            | `java.util.Map` where keys are property names                       |
+| `DefaultsConfigContext`       | Default configuration                                               |
 
 We'll see examples of each of these below, focusing specifically on `StandardConfigContext`, `SystemSettingsConfigContext`, and `EnvVarConfigContext` in addition to briefly discussing the behavior of `DefaultsConfigContext` and `MapConfigContext`.
 
