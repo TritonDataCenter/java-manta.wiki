@@ -36,8 +36,8 @@ config.setMantaUser("you");
 config.setMantaKeyId("5b:7e:fd:27:2e:8c:4c:3a:0e:6e:07:24:f8:62:8c:b9");
 
 /*
-  These two calls set the same values DefaultsConfigContext would provide
-  and are needed if only StandardConfigContext being used.
+  The following two parameters set the same values DefaultsConfigContext would provide
+  and are needed when only a StandardConfigContext is being used.
 */
 
 config.setMantaURL("https://us-east.manta.joyent.com:443")
