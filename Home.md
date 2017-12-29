@@ -14,10 +14,9 @@ The following guides have been created to make it easier to get started with the
 [Installing java-manta]() is easy, but how do you actually use the features it provides? These guides provide high-level introductions to features of the library, providing code samples along the way and links to guides with deeper explanations. If you're not sure where to begin this is the list for you!
 
 - [Configuring your client](wiki/configuring-your-client)
-- [Uploading your first file](wiki/uploading-your-first-file)
-- [Directories](wiki/directories)
-- [Client-side encryption](wiki/client-side-encryption)
-- [Jobs](wiki/jobs)
+- [Uploading your first object](wiki/uploading-your-first-file)
+- Directories - **COMING SOON**
+- Jobs - **COMING SOON**
 - [Multipart Uploads](wiki/multipart-uploads)
 
 ## Configuration
@@ -56,4 +55,4 @@ There are [29 configuration parameters](../blob/master/USAGE.md#parameters) avai
 # Error Handling
 
 - Exceptions - **COMING SOON**
-- Retries - **COMING SOON**
+- [Retries](wiki/retries)

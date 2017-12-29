@@ -17,13 +17,14 @@ An example `ConfigContext` with encryption enabled:
 ConfigContext config = new ChainedConfigContext(
     new DefaultsConfigContext(),
     new EnvVarConfigContext(),
-    new SystemSettingsConfigContext(),
+    new SystemSettingsConfigContext())
 
     /* Standard credentials */
     .setMantaUser(mantaUserName)
     .setMantaKeyId(publicKeyId)
     .setMantaKeyPath(privateKeyPath)
 
+    /* Encryption settings */
     .setClientEncryptionEnabled(true)
     .setEncryptionAlgorithm("AES256/CTR/NoPadding")
     .setEncryptionKeyId("personal-256")
