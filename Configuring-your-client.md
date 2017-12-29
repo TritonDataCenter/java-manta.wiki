@@ -79,7 +79,7 @@ ConfigContext config = new ChainedConfigContext(
   new SystemSettingsConfigContext());
 ```
 
-The above snippet is recommended for users that want to get started quickly.
+The above snippet is recommended for users that want to get started quickly and don't want to compile credentials or the location of credentials into their code.
 
 # Appendix
 

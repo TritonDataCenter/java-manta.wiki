@@ -11,7 +11,7 @@ The following guides have been created to make it easier to get started with the
 
 ## Getting Started
 
-- [`ConfigContext` and Friends](wiki/guide-start-configcontext-and-friends)
+- [Configuring your client](wiki/Configuring-your-client)
 - [Uploading your first file](wiki/guide-start-put-first-file)
 - [Directories](wiki/guide-start-encryption)
 - [Encryption](wiki/guide-start-client-side-encryption)
