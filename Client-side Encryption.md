@@ -1,5 +1,3 @@
-# Client-side encryption
-
 A user-specified key ID is required to allow identification of which key was used to encrypt an object. Performing encryption within the client grants users of java-manta the ability to prevent access to application data in situations where manta itself might be compromised. At the same time, this means that there is no server-side assistance for performing encryption and it is entirely up to the user of java-manta to manage their encryption secrets.
 
 ## Enabling encryption

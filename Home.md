@@ -11,18 +11,20 @@ The following guides have been created to make it easier to get started with the
 
 ## Getting Started
 
-- [Configuring your client](wiki/Configuring-your-client)
-- [Uploading your first file](wiki/guide-start-put-first-file)
-- [Directories](wiki/guide-start-encryption)
-- [Encryption](wiki/guide-start-client-side-encryption)
-- [Jobs](wiki/guide-start-jobs)
-- [Multipart Uploads](wiki/guide-start-multipart-quickstart)
+[Installing java-manta]() is easy, but how do you actually use the features it provides? These guides provide high-level introductions to features of the library, providing code samples along the way and links to guides with deeper explanations. If you're not sure where to begin this is the list for you!
+
+- [Configuring your client](wiki/configuring-your-client)
+- [Uploading your first file](wiki/uploading-your-first-file)
+- [Directories](wiki/directories)
+- [Client-side encryption](wiki/client-side-encryption)
+- [Jobs](wiki/jobs)
+- [Multipart Uploads](wiki/multipart-uploads)
 
 ## Configuration
 
 There are [29 configuration parameters](../blob/master/USAGE.md#parameters) available for tweaking! These settings include basic credentials, performance tuning, and encryption behavior, but also extends to _how_ java-manta is installed and what other extensions are available.
 
-- [Credentials, keys, and encryption](wiki/guide-config-credentials-keys-and-encryption)
+- [Credentials, keys, and encryption settings](wiki/credentials-keys-and-encryption)
 - [Logging](wiki/guide-config-logging)
 - Performance tuning - **COMING SOON**
 - Credentials, reloaded! - **COMING SOON**

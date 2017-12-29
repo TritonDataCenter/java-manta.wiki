@@ -1,5 +1,3 @@
-# Credentials, keys, and encryption
-
 ## Specifying credentials
 
 In order to identify a user, the java-manta client requires a minimum of a username, private key, and private key ID. This private key is provided to the [java-http-signature](https://github.com/joyent/java-http-signature) library in order to authorize requests against manta while the key fingerprint is used to verify that the loaded key is the key expected by the user.
