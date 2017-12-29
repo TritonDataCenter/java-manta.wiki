@@ -1,4 +1,3 @@
-
 The `put` methods of `MantaClient` which deal with objects specifically supply overloads for a variety of types:
 
   - `String`, with overloads for character sets
@@ -9,7 +8,11 @@ The `put` methods of `MantaClient` which deal with objects specifically supply o
 
 Note that the `OutputStream` variants behave differently and have implications on resource consumption different from the other variants. Creating objects using an `OutputStream` is covered in a [later section](#outputstreams) of this guide.
 
-## Files
+In addition to creating objects by providing their content directly, we can also create "links" to existing objects with new names without having to actually copy any data around. This is achieved by manta's [SnapLink](https://apidocs.joyent.com/manta/#snaplinks) feature.
+
+Directories are also created using a `PUT` operation achieved by the `putDirectory` methods. The guide on [getting started with directories](../directories) provides more information about the various ways one can create, list, and delete directories.
+
+## `File`s
 
 Strings aren't terribly interesting so let's upload a local image file residing at `/tmp/flower.jpg`:
 
@@ -53,6 +56,43 @@ System.out.println(strPutResponse);
 ```
 
 In this case, `contentType` has been automatically detected. We can override the content-type by passing a `MantaHttpHeaders` object we construct ourselves. This may be necessary if the object extension does not indicate a filetype and automatic filetype detection fails.
+
+## `byte[]`
+
+In the rare case that you have a raw array of bytes to upload into manta, the `byte[]` variants of `put` can be used to upload those bytes.
+
+## `InputStream`
+
+It's possible to minimize memory usage at the expense of the ability to automatically retry requests. This can be beneficial if a large object is being uploaded which cannot be saved to disk and is larger than available memory. In this case, passing an `InputStream` as the request body will allow the client to stream an indefinitely large object into manta.
+
+Let's assume we've been handed an `InputStream` implementation from another API (some object implementing a `getInputStream` method in this case). We can upload that data using the following code:
+
+```java
+String path = "/you/stor/massive-object"
+InputStream generatedData = randomDataSource.getInputStream();
+
+MantaObjectResponse isPutResponse = client.put(path, generatedData);
+```
+
+If the size of the `InputStream` is known ahead of time and is smaller than the `manta.upload_buffer_size` setting, the stream will be read into memory and sent as a byte buffer. Specifying a content-length will also avoid the usage of chunked transfer-encoding and can improve performance.
+
+## `OutputStream`
+
+Similar to `InputStream`s, it is possible upload data through an `OutputStream`.
+
+```java
+MantaObjectOutputStream out = mantaClient.putAsOutputStream(path);
+
+try {
+    out.write("small data stream".getBytes(StandardCharsets.UTF_8));
+} finally {
+    out.close();
+}
+
+MantaObjectResponse uploaded = out.getObjectResponse();
+```
+
+See the relevant JavaDoc for an explanation of the resource requirements for writing data through an `OutputStream`.
 
 ## A note on headers and metadata
 

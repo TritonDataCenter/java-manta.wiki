@@ -11,7 +11,7 @@ The following guides have been created to make it easier to get started with the
 
 ## Getting Started
 
-[Installing java-manta]() is easy, but how do you actually use the features it provides? These guides provide high-level introductions to features of the library, providing code samples along the way and links to guides with deeper explanations. If you're not sure where to begin this is the list for you!
+[Installing java-manta](../blob/master/USAGE.md#using-maven) is easy, but how do you actually use the features it provides? These guides provide high-level introductions to features of the library, providing code samples along the way and links to guides with deeper explanations. If you're not sure where to begin this is the list for you!
 
 - [Configuring your client](wiki/configuring-your-client)
 - [Uploading your first object](wiki/uploading-your-first-file)
