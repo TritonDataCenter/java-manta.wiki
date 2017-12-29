@@ -14,7 +14,7 @@ The following guides have been created to make it easier to get started with the
 - [`ConfigContext` and Friends](wiki/guide-start-configcontext-and-friends)
 - [Uploading your first file](wiki/guide-start-put-first-file)
 - [Directories](wiki/guide-start-encryption)
-- [Encryption](wiki/guide-start-encryption)
+- [Encryption](wiki/guide-start-client-side-encryption)
 - [Jobs](wiki/guide-start-jobs)
 - [Multipart Uploads](wiki/guide-start-multipart-quickstart)
 
@@ -24,34 +24,34 @@ There are [29 configuration parameters](../blob/master/USAGE.md#parameters) avai
 
 - [Credentials, keys, and encryption](wiki/guide-config-credentials-keys-and-encryption)
 - [Logging](wiki/guide-config-logging)
-- [Performance tuning](wiki/guide-config-performance-tuning)
-- [Credentials, reloaded!](wiki/guide-config-credentials-reloaded!)
-- [JMX and `ConfigContextMBean`](wiki/guide-config-jmx-and-configcontextmbean)
-- [Performance tuning, revisited](wiki/guide-config-performance-tuning-revisited)
-- [Maximum customization with `HttpClientBuilder`](wiki/guide-config-maximum-customization-with-httpclientbuilder)
+- Performance tuning - **COMING SOON**
+- Credentials, reloaded! - **COMING SOON**
+- JMX and `ConfigContextMBean` - **COMING SOON**
+- Improving performance with extensions - **COMING SOON**
+- Maximum customization with `HttpClientBuilder` - **COMING SOON**
 
 ## Interacting with objects
 
 - [Existence, headers, and metadata](wiki/guides-objects-existence-headers-and-metadata)
 - [The many flavors of `PUT`](wiki/guides-objects-the-many-flavors-of-put)
-- [Directories](wiki/guides-objects-directories)
-- [Copy, move, SnapLink, and object versioning](wiki/guides-objects-copy-move-snaplink)
-- [`MantaSeekableByteChannel`](wiki/guides-objects-mantaseekablebytechannel)
-- [Signed URIs](wiki/guides-objects-signed-uris)
+- Directories - **COMING SOON**
+- Copy, move, SnapLink, and object versioning - **COMING SOON**
+- `MantaSeekableByteChannel` - **COMING SOON**
+- Generating Signed URIs - **COMING SOON**
 
 ## Multipart Uploads
 
 - [The `MultipartManager`s](wiki/guides-mpu-the-multipartmanagers)
 - [Adding encryption](wiki/guides-mpu-adding-encryption)
-- [Serializing encryption state](wiki/guides-mpu-serializing-encryption-state)
+- Serializing encryption state - **COMING SOON**
 
 ## Encryption
 
-- [Metatada](wiki/guides-encryption-metatada)
-- [Objects](wiki/guides-encryption-objects)
-- [Multipart Uploads](wiki/guides-encryption-multipart-uploads)
+- Objects - **COMING SOON**
+- Metatada - **COMING SOON**
+- Multipart Uploads - **COMING SOON**
 
 # Error Handling
 
-- [Exceptions](wiki/guides-errors-exceptions)
-- [Retries](wiki/guides-errors-retries)
+- Exceptions - **COMING SOON**
+- Retries - **COMING SOON**
