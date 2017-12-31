@@ -24,13 +24,36 @@ Below is a listing of a local folder containing some files related to java-manta
     └── ScratchIT.java
 ```
 
-## Structure of our program
+## Generating a project
 
-To make option parsing simpler we'll use the excellent [picocli project](http://picocli.info/). This project allows us to parse arguments and options using just a few easy-to-read annotations. Don't fret if you're not familiar with this project, we'll be using the simplest possible features:
+We'll use the standard Maven quickstart archetype to generate our project:
+
+```
+$ mvn archetype:generate -DgroupId=com.example -DartifactId=directory-upload -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+```
+
+Once the project has been generated add the following dependencies in your pom file:
+
+```
+<dependency>
+    <groupId>info.picocli</groupId>
+    <artifactId>picocli</artifactId>
+    <version>LATEST</version>
+</dependency>
+<dependency>
+    <groupId>com.joyent.manta</groupId>
+    <artifactId>java-manta-client</artifactId>
+    <version>LATEST</version>
+</dependency>
+```
+
+To make option parsing simpler we'll use the excellent [picocli project](http://picocli.info/). This project allows us to parse arguments and options using just a few easy-to-read annotations. Don't fret if you're not familiar with picocli since we'll be using the simplest possible features:
 
  - `@Option` for optional arguments, allowing the user to specify whether or not we should follow symlinks
  - `@Parameters` for required parameters, specifying an index and description
  - by implementing `Callable<Void>`, a standard Java interface indicating that the class has a `call` method returning `Void`, picocli will perform option/argument parsing and error handling on our behalf
+
+Go ahead and replace the default `App` class with the following snippet:
 
 ```java
 public class DirectoryUpload implements Callable<Void> {
