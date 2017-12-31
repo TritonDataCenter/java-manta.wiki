@@ -19,6 +19,12 @@ The following guides have been created to make it easier to get started with the
 - Jobs - **COMING SOON**
 - [Multipart Uploads](wiki/multipart-uploads)
 
+## Blueprints
+
+These guides serve as guided examples for accomplishing a task. 
+
+- [Cloning a directory tree](wiki/Cloning-a-directory-tree)
+
 ## Configuration
 
 There are [29 configuration parameters](../blob/master/USAGE.md#parameters) available for tweaking! These settings include basic credentials, performance tuning, and encryption behavior, but also extends to _how_ java-manta is installed and what other extensions are available.
